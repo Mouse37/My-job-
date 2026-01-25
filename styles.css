@@ -1,0 +1,46 @@
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+  background-color: lavender;
+}
+.TestPar {
+   font-size: 30px;
+   background-color: green;
+}
+button {
+   color: blue; 
+   font-size: 40px;
+}
+
+#TestId {
+  color: yellow;
+}
+
+a {
+ color: grey;
+font-size: 50px;
+}
+
+p a {
+color: pink;
+font-size: 60px;
+}
+div a {
+color: lavender;
+}
+
+ul a{ 
+  color: blue;
+}
+ol {
+ color: green;
+}
